@@ -809,6 +809,13 @@
     }
   },
   {
+    "id": "com.ubercharged.driverdriver",
+    "url": "https://github.com/chosen-man/driver-driver",
+    "name": "Driver Driver",
+    "author": "chosen-man",
+    "categories": ["Utilities"]
+  },
+  {
     "id": "809443320",
     "url": "https://github.com/mjkoo/omnipack",
     "name": "Omnipack Updates",
